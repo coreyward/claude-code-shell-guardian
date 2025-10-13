@@ -1,0 +1,27 @@
+{
+  "name": "claude-shell-guardian",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A PreToolUse hook for Claude Code that provides safety checks for shell commands",
+  "main": "src/index.ts",
+  "bin": {
+    "claude-shell-guardian": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "build": "bun build --compile --outfile=build/claude-shell-guardian ./src/index.ts",
+    "test": "bun test",
+    "test:watch": "bun test --watch",
+    "lint": "oxlint --type-aware --config .oxlintrc.json",
+    "lint:fix": "oxlint --fix"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "oxlint": "latest",
+    "oxlint-tsgolint": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "packageManager": "pnpm@10.18.2+sha512.9fb969fa749b3ade6035e0f109f0b8a60b5d08a1a87fdf72e337da90dcc93336e2280ca4e44f2358a649b83c17959e9993e777c2080879f3801e6f0d999ad3dd"
+}

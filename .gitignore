@@ -1,0 +1,9 @@
+/node_modules
+/build
+/bin
+/dist
+.DS_Store
+/tmp
+*.local.*
+*.tsbuildinfo
+
